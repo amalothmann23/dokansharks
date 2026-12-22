@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="styles/syle.css" />
+    <title>login page</title>
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-dark sticky-top">
+      <div class="container-fluid">
+        <div class="iconbrand d-flex align-items-center g-2 text-light">
+          <i class="fas fa-user-secret"></i>
+          <a class="navbar-brand text-light" href="#">dokan shop</a>
+        </div>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-end d-flex"
+          id="navbarNavDropdown"
+        >
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-danger"
+                aria-current="page"
+                href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#latest-products"
+                >latest products</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#top-deals">top deals</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-light" href="#">login</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle text-light"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                pages
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">About us</a></li>
+                <li><a class="dropdown-item" href="#">Men's</a></li>
+                <li><a class="dropdown-item" href="#">Women's</a></li>
+                <li><a class="dropdown-item" href="#">kid's</a></li>
+                <li><a class="dropdown-item" href="#">Accessories</a></li>
+                <li><a class="dropdown-item" href="#">Contact us</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- end of navbar -->
+
+    <!-- login page -->
+    <main class="login bg-light">
+      <h2 class="text-center">Sign In</h2>
+
+      <div class="social d-flex justify-content-center flex-wrap">
+        <button type="button" class="facebook bg-primary">
+          Sign In With Facebook
+        </button>
+        <button type="button" class="google bg-danger">
+          Sign In With Google+
+        </button>
+      </div>
+
+      <h4 class="text-center">Or</h4>
+
+      <form>
+        <input type="text" placeholder="User Name" required />
+        <input type="password" placeholder="Password" required />
+        <label><input type="checkbox" /> Remember Me</label>
+        <button type="submit" class="signin">Sign In</button>
+      </form>
+
+      <a href="#" class="forgot">Forget Password?</a>
+      <hr />
+      <a href="https://dokanfashion01.vercel.app/sign-up.html" class="signup bg-primary"
+        >Sign Up New Account</a
+      >
+    </main>
+    <!-- end of login -->
+
+
+    <!-- footer -->
+    <footer class="bg-dark text-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3"><h4>Dokan Shop</h4></div>
+          <div class="col-md-3">
+            <h5>Shopping &amp; Categories</h5>
+            <ul>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/menproduct.html"
+                  >Men's shopping</a
+                >
+              </li>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/womenproduct.html"
+                  >Women's shopping</a
+                >
+              </li>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/kidsproduct.html"
+                  >Kids's shopping</a
+                >
+              </li>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/accessories.html"
+                  >Accessories</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h5>Useful Links</h5>
+            <ul>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/index.html"
+                  >Home Page</a
+                >
+              </li>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/about-us.html"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a href="https://dokanfashion01.vercel.app/contact.html"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-3">
+            <h5>Help &amp; Information</h5>
+            <ul>
+              <li><a href="#">Help</a></li>
+              <li><a href="#">FAQ'S</a></li>
+              <li><a href="#">Track Your Shipping</a></li>
+            </ul>
+          </div>
+          <hr />
+        </div>
+        <p class="text-center mb-0">
+          Copyright &copy; 2022 DokanShop All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- end of footer -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.9/js/bootstrap.min.js"></script>
+  </body>
+</html>

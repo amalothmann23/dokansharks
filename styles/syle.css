@@ -27,7 +27,19 @@
 .dropdown-item:hover {
   color: indianred !important;
 }
+.navbar-nav .nav-link {
+  border: 1px;
+  border-radius: 12%/25%;
+  padding: 8px 12px;
+  transition: 0.3s;
+}
 
+.navbar-nav .nav-link:hover {
+  background-color: indianred;
+  color: white !important;
+  text-transform: uppercase;
+  font-size: 14px;
+}
 .card:hover {
   transform: translateY(-8px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
@@ -67,8 +79,144 @@
   font-size: 35px;
 }
 
+footer {
+  padding: 40px 0 20px;
+  margin-top: 40px;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+}
+footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+footer a:hover {
+  color: indianred;
+}
 
-footer { padding: 40px 0 20px; margin-top: 40px; }
-footer ul { list-style: none; padding: 0; }
-footer a { color: #ccc; text-decoration: none; }
-footer a:hover { color: indianred; }
+.feedback {
+  font-family: "Poppins", sans-serif;
+  text-transform: capitalize;
+}
+
+.feedback h4 {
+  color: indianred;
+  text-decoration: underline;
+  font-size: 24px;
+  margin-top: 30px;
+  margin-bottom: 16px;
+}
+
+.send {
+  background-color: indianred !important;
+  color: white !important;
+}
+
+.login {
+  max-width: 550px;
+  margin: auto;
+  padding: 50px 80px;
+  border-right: 3px solid #999;
+  border-radius: 40px;
+}
+
+.social {
+  margin: 40px 0;
+  gap: 10px;
+}
+.social button {
+  color: white;
+  font-weight: 500;
+  padding: 14px 12px;
+  border: 0;
+}
+
+.login input[type="text"],
+.login input[type="password"] {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 5px;
+  border: 2px solid #999;
+  border-right: 0;
+  border-bottom: 0;
+}
+.login label {
+  display: block;
+  margin: 15px 0 25px;
+  letter-spacing: 1px;
+}
+
+.signin,
+.signup {
+  display: block;
+  width: 100%;
+  color: white;
+  font-weight: 500;
+  text-align: center;
+  border: 0;
+}
+.signin {
+  background: green;
+  padding: 14px;
+  border-radius: 18px;
+}
+.forgot {
+  display: inline-block;
+  margin-top: 45px;
+  color: cornflowerblue;
+  text-decoration: none;
+}
+.signup {
+  padding: 15px;
+  border-radius: 28px;
+  text-decoration: none;
+}
+
+.banner {
+  height: 420px;
+  padding-top: 100px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+  background-image: url("https://dokanfashion01.vercel.app/images/about-us-page-heading.jpg");
+  background-size: cover;
+}
+.banner h1 {
+  font-size: 30px;
+  margin-top: 3em;
+}
+.banner p {
+  font-size: 24px;
+}
+
+.contact-row {
+  margin-top: 100px;
+}
+.map {
+  width: 100%;
+  max-width: 350px;
+  height: 500px;
+  padding: 16px;
+  border: 12px solid #ddd;
+}
+.info {
+  text-align: center;
+}
+.info h2 {
+  color: indianred;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-decoration: underline;
+  margin-top: 40px;
+}
+.info p {
+  color: #777;
+  font-size: 26px;
+  font-weight: 500;
+}
+.feedback{
+  padding: 3em;
+}
