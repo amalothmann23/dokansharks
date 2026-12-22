@@ -1,0 +1,74 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  padding: 10px 40px;
+  background-color: #343a40 !important;
+}
+
+.iconbrand {
+  font-size: 36px;
+}
+
+.navbar-brand {
+  font-size: 30px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.nav-link.active {
+  color: indianred !important;
+  font-weight: 700;
+}
+.nav-link:hover,
+.dropdown-item:hover {
+  color: indianred !important;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card .btn:hover {
+  background: indianred;
+  border-color: indianred;
+}
+
+/* the box holding each picture and its text */
+.trans {
+  position: relative; /* keeps the text inside this box */
+}
+
+/* the text: hidden at first */
+.trans p {
+  position: absolute;
+  color: white;
+  top: 0;
+  left: 15px;
+  padding: 4px 10px;
+  background-color: rgba(205, 92, 92, 0.9);
+  font-weight: 600;
+  margin: 4px auto;
+  transform: scale(0);
+  transition: 0.5s;
+}
+
+/* when the mouse is over the box, show the text */
+.trans:hover p {
+  transform: scale(1);
+  width: 17pc;
+  height: 10pc;
+  padding-top: 4px;
+  padding-left: 15px;
+  font-size: 35px;
+}
+
+
+footer { padding: 40px 0 20px; margin-top: 40px; }
+footer ul { list-style: none; padding: 0; }
+footer a { color: #ccc; text-decoration: none; }
+footer a:hover { color: indianred; }
